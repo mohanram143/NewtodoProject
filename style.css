@@ -1,0 +1,103 @@
+*{
+    margin:0%;
+    padding:0%;
+}
+
+div#container{
+    background-color: blue;
+    height: 250px;
+    width: 350px;
+    margin-top: 9px;
+    margin-left: 440px;
+    padding-top: 50px;
+    padding-left: 50px;
+    border-radius: 18px;
+}
+input{
+    margin-bottom: 15px;
+     
+}
+
+input#password{
+    margin-left: 5px;
+}
+
+input#age{
+             margin-left: 43px;
+}
+input#password{
+        margin-left: 10px;
+}
+input#name{
+        margin-left: 32px;
+}
+input#email{
+        margin-left: 32px;
+}
+button#button{
+        margin-top: 10px;
+        margin-left: 100px;
+        height: 40px;
+        width: 40px;
+        border-radius: 10px;
+        background: linear-gradient(325deg, #e8dddd, #cc8746e8);
+
+}
+button#button:hover{
+        background: linear-gradient(325deg, #e8dddd, #efefef00);
+
+    }
+
+div#todoList p{
+    height: 40px;
+    width: 669px;
+    background-color: orange;
+    padding-top: 7px;
+    margin-left: 354px;
+    margin-top: 10px;
+    padding-left: 11px;
+    border-radius: 5px
+} 
+
+
+
+
+
+
+
+
+
+/* 
+div#container{
+        height: 300px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid;
+    margin-left: 450px;
+    margin-top: 10px;
+    background-color: blue;
+    border-radius: 10px;
+}
+div#todoList p{
+    height: 40px;
+    width: 300px;
+    background-color: orange;
+    display: flex;
+    margin-top: 15px;
+    margin-left: 452px;
+    border-radius: 5px;
+    margin-right: 5px;
+}
+div#todoList p button{
+        height: 23px;
+}
+div#todoList p button {
+        display: flex;
+    justify-content: right;
+    align-items: inherit;
+    margin-left: 15px;
+    margin-top: 5px;
+
+} */
